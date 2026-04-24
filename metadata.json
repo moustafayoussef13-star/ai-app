@@ -1,0 +1,5 @@
+{
+  "name": "Shopify Analytics Dashboard",
+  "description": "Calculate cancellation rates, total revenue, and profit/loss with ad spend and shipping costs.",
+  "requestFramePermissions": []
+}
